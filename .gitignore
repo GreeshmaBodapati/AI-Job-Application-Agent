@@ -1,0 +1,23 @@
+
+# Local data: SQLite database and uploaded resumes never leave this machine.
+data/*
+!data/.gitkeep
+
+# Environment variables with real credentials.
+.env
+.env.*
+
+# Python virtual environment.
+.venv/
+venv/
+
+# Python artifacts.
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+
+# IDE and editor files.
+.vscode/
+.idea/
+normalization_error.txt
